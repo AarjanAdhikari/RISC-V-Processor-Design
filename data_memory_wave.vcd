@@ -1,0 +1,103 @@
+$date
+	Fri Dec  4 22:42:50 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module data_memory_tb $end
+$var wire 32 ! ReadData [31:0] $end
+$var reg 1 " MemRead $end
+$var reg 1 # MemWrite $end
+$var reg 32 $ WriteData [31:0] $end
+$var reg 32 % address [31:0] $end
+$var reg 1 & clk $end
+$var integer 32 ' errors [31:0] $end
+$scope module uut $end
+$var wire 1 " MemRead $end
+$var wire 1 # MemWrite $end
+$var wire 32 ( WriteData [31:0] $end
+$var wire 32 ) address [31:0] $end
+$var wire 1 & clk $end
+$var wire 32 * ReadData [31:0] $end
+$var integer 32 + i [31:0] $end
+$upscope $end
+$scope task check $end
+$var reg 32 , expected [31:0] $end
+$var reg 240 - test_name [240:1] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx -
+bx ,
+b100000000 +
+b0 *
+b0 )
+b0 (
+b0 '
+0&
+b0 %
+b0 $
+0#
+0"
+b0 !
+$end
+#5000
+1&
+#10000
+1#
+b101010 $
+b101010 (
+0&
+#15000
+1&
+#16000
+b101010 !
+b101010 *
+1"
+0#
+#17000
+b101001001100101011000010110010000100000011000010110010001100100011100100110010101110011011100110010000000110000 -
+b101010 ,
+#20000
+b0 !
+b0 *
+1#
+b1100011 $
+b1100011 (
+b100 %
+b100 )
+0&
+#25000
+b1100011 !
+b1100011 *
+1&
+#26000
+0#
+#27000
+b101001001100101011000010110010000100000011000010110010001100100011100100110010101110011011100110010000000110100 -
+b1100011 ,
+#28000
+b101010 !
+b101010 *
+b0 %
+b0 )
+#29000
+b10001100110100101110010011100110111010000100000011011000110111101100011011000010111010001101001011011110110111000100000011101010110111001100011011010000110000101101110011001110110010101100100 -
+b101010 ,
+#30000
+b0 !
+b0 *
+0"
+0&
+#31000
+b1010010011001010110000101100100001000000110010001101001011100110110000101100010011011000110010101100100 -
+b0 ,
+#32000

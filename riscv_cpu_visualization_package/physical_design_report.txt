@@ -1,0 +1,20 @@
+RISC-V CPU physical-design visualization report
+
+Signal nets declared in final DEF: 188
+Special nets declared in final DEF: 2
+Signal route segments extracted: 1158
+Power route shapes extracted: 113
+Signal route segments by layer:
+  met1: 694
+  met2: 424
+  met3: 38
+  met4: 2
+  met5: 0
+Die area from DEF (microns): (0.0, 0.0, 60.365, 60.365)
+Final GDS size: 380,560 bytes
+Final ODB size: 2,217,508 bytes
+
+Visualization note:
+The PNGs plot routed DEF geometry as centerlines, with the power shapes overlaid in yellow.
+They are faithful routing maps derived from the supplied final DEF, not a foundry signoff image.
+The GDS is included separately as the authoritative final layout stream file.
