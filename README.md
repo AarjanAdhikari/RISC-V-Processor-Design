@@ -209,16 +209,14 @@ Windows users can use WSL or a Linux-based environment. Google Colab can also be
 Open a terminal and run:
 
 ```bash
-git clone https://github.com/AarjanAdhikari/YOUR_REPOSITORY.git
+git clone https://github.com/AarjanAdhikari/RISC-V-Processor-Design.git
 ```
 
 Navigate into the project directory:
 
 ```bash
-cd YOUR_REPOSITORY
+cd RISC-V-Processor-Design
 ```
-
-Replace `YOUR_REPOSITORY` with the actual GitHub repository name.
 
 ### 2. Check the tools
 
