@@ -8,7 +8,7 @@ The goal is to demonstrate how a processor designed at the RTL level can be tran
 
 ---
 
-RISC_ARCHITECTURE.png
+![My Picture](RISC_ARCHITECTURE.png)
 
 ## Table of Contents
 
